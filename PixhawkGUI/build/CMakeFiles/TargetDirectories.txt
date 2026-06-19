@@ -1,0 +1,5 @@
+/home/lagaca/Desktop/iha/PixhawkGUI/build/CMakeFiles/PixhawkGUI.dir
+/home/lagaca/Desktop/iha/PixhawkGUI/build/CMakeFiles/edit_cache.dir
+/home/lagaca/Desktop/iha/PixhawkGUI/build/CMakeFiles/rebuild_cache.dir
+/home/lagaca/Desktop/iha/PixhawkGUI/build/CMakeFiles/PixhawkGUI_autogen_timestamp_deps.dir
+/home/lagaca/Desktop/iha/PixhawkGUI/build/CMakeFiles/PixhawkGUI_autogen.dir

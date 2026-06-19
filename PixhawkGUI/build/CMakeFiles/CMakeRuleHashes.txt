@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+d4d6c6b0ad4b21df059bd8526de57f5e CMakeFiles/PixhawkGUI_autogen
+d4d6c6b0ad4b21df059bd8526de57f5e CMakeFiles/PixhawkGUI_autogen_timestamp_deps
+6130aa4df1ada36e3e93fd70c282db48 PixhawkGUI_autogen/timestamp
